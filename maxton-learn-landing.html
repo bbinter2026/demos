@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maxton Learn · Manuals, exams and assessments for Maxton Training Consultancy</title>
+<meta name="description" content="Demonstration: an online learning and admin system for Maxton Training Consultancy. Student registration, online manuals, exams, practical assessments, Portfolio of Evidence and verifiable certificates.">
+<meta name="theme-color" content="#0a1730">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a1730;--blue:#1f8fd0;--blue2:#43b6f0;--gold:#f5c518;--gold2:#ffe07a;--text:#eef4fa;--mute:#b4c4d6;--line:rgba(255,255,255,.16);--danger:#ef6b6b;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px;height:auto;background:var(--bg)}html,body{margin:0}
+body{font-family:'Poppins',system-ui,sans-serif;font-size:clamp(15px,.9rem + .2vw,18px);line-height:1.6;color:var(--text);background:var(--bg);overflow-x:hidden;min-height:100vh;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(900px 500px at 85% -5%,rgba(31,143,208,.35),transparent 60%),radial-gradient(700px 500px at 0% 40%,rgba(245,197,24,.10),transparent 60%),var(--bg)}
+a,button{color:inherit;text-decoration:none;font-family:inherit;-webkit-tap-highlight-color:transparent}
+button{cursor:pointer;border:0;background:none;padding:0}
+h1,h2,h3,p{margin:0}
+.w{width:min(1160px,100% - 2*clamp(16px,4vw,40px));margin-inline:auto}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold2);outline-offset:2px;border-radius:6px}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(10,23,48,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .w{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;min-height:64px;padding-block:8px;flex-wrap:wrap}
+.b{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:.02em}.b i{font-style:normal;display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--blue),#0e5f94);border:1.5px solid var(--gold);font-size:19px}.b small{display:block;font-size:10.5px;font-weight:600;color:var(--gold);letter-spacing:.04em;margin-top:-4px}
+.nav .l{display:flex;gap:22px}.nav .l a{font-size:14px;color:#d6e2ef;padding:11px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .25s}.nav .l a:hover{color:#fff;border-color:var(--blue2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 28px;border-radius:999px;font-weight:600;font-size:15px;line-height:1.2;text-align:center;border:1.5px solid var(--blue2);background:linear-gradient(135deg,#0e5f94,#1479b8);color:#fff;box-shadow:0 0 18px rgba(67,182,240,.35);transition:transform .18s,filter .25s}
+.btn.g{background:rgba(255,255,255,.08);border-color:var(--gold);box-shadow:none}.btn.y{background:var(--gold);color:#241a00;border-color:var(--gold2);box-shadow:0 0 18px rgba(245,197,24,.3)}
+.btn:hover,.cb:hover{transform:translateY(-2px);filter:brightness(1.1)}.btn:active,.cb:active{transform:scale(.96)}
+.nav .btn{padding:9px 18px;font-size:13px}
+@media(max-width:700px){.nav .btn{display:none}.nav .l{order:3;width:100%;justify-content:space-between;gap:6px}}
+.hero{display:grid;grid-template-columns:.9fr 1.2fr;align-items:center;gap:clamp(16px,3vw,40px);padding-block:clamp(24px,5vw,56px)}
+.ht{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.it{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:clamp(22px,3.2vw,32px);color:var(--blue2)}
+h1{margin:8px 0 0;font-weight:800;line-height:1.08;font-size:clamp(30px,4.8vw,54px);background:linear-gradient(180deg,#fff,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{margin:16px 0 24px;font-size:clamp(15px,1.5vw,19px);color:var(--mute);max-width:32em;line-height:1.55}
+.cta-r{display:flex;flex-wrap:wrap;gap:12px;width:100%}
+.hint{margin:18px 0 0;color:var(--gold2);font-size:14px;font-weight:500}
+.dm{min-width:0}
+.it,h1,.sub,.cta-r{animation:up .7s cubic-bezier(.2,.8,.2,1) backwards}h1{animation-delay:.08s}.sub{animation-delay:.16s}.cta-r{animation-delay:.24s}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@media(max-width:940px){.hero{grid-template-columns:1fr;text-align:center}.ht{align-items:center}.sub{margin-inline:auto}.cta-r{justify-content:center}}
+.mock{background:rgba(9,22,44,.88);border:1px solid var(--line);border-radius:22px;box-shadow:0 0 40px rgba(67,182,240,.22),0 24px 50px rgba(0,0,0,.4);overflow:hidden;text-align:left}
+.mbar{display:flex;gap:4px;padding:10px;background:rgba(8,18,38,.85);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap}
+.mbar button{flex:none;font-size:13px;font-weight:600;color:var(--mute);padding:9px 14px;border-radius:99px;transition:background-color .25s,color .25s}.mbar button:hover{color:#fff;background:rgba(255,255,255,.07)}.mbar button[aria-selected=true]{background:#1479b8;color:#fff}
+.mbody{padding:16px;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,135px),1fr))}.pn[hidden]{display:none}
+.k{background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:14px;padding:12px}.k small{display:block;color:var(--mute);font-size:12px}.k b{display:block;font-size:clamp(17px,1.6vw,22px);margin-top:2px}.k i{font-style:normal;font-size:12px;color:var(--mute)}
+.k.g b{color:var(--blue2)}.k.r b{color:var(--danger)}.k.a b{color:var(--gold2)}
+.rows{grid-column:1/-1;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:14px;padding:4px 14px;font-size:14px}
+.rows div{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 10px;padding:10px 0;border-bottom:1px solid var(--line)}.rows div:last-child{border:0}
+.rows span small{display:block;color:var(--mute);font-size:12px}.rows b{font-weight:700;white-space:nowrap}
+.rows em{font-style:normal;font-size:12px;font-weight:700;padding:2px 10px;border-radius:99px}
+.e1{background:rgba(67,182,240,.18);color:var(--blue2)}.e2{background:rgba(239,107,107,.16);color:var(--danger)}.e3{background:rgba(255,224,122,.16);color:var(--gold2)}
+.cl{text-align:center;font-size:12.5px;color:var(--mute);margin-top:10px}
+.ev{padding-block:6px}.ev ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.ev li{padding:5px 14px;border-radius:99px;border:1px solid var(--gold);color:var(--gold2);font-size:13.5px;font-weight:600}
+section{padding-block:clamp(22px,4.5vw,44px)}
+h2{font-size:clamp(24px,3.2vw,34px);font-weight:700;text-align:center;line-height:1.2;margin-bottom:8px}
+h2+.sub{text-align:center;margin:0 auto 26px;max-width:36em}
+h3{font-size:17px;line-height:1.25;font-weight:700}
+.grp{color:var(--gold2);margin:30px 0 14px;font-size:18px;padding-left:12px;border-left:3px solid var(--blue2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}.grid.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.card{display:block;min-width:0;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:16px;padding:18px;transition:transform .25s,border-color .25s}
+.card:hover{border-color:var(--blue2);transform:translateY(-3px)}.card h3{color:var(--gold2)}.card p{margin-top:6px;font-size:15px;line-height:1.45;color:#dce8f2}
+.ico{width:44px;height:44px;border-radius:50%;background:var(--blue);display:grid;place-items:center;font-size:22px;margin-bottom:12px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.steps li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:16px;padding:18px}
+.steps b{flex:none;width:42px;height:42px;border-radius:50%;background:var(--blue);display:grid;place-items:center}.steps p{margin-top:4px;font-size:15px;color:#dce8f2}
+.promo{text-align:center;margin:0 auto 24px;max-width:640px;padding:12px 18px;border:1.5px solid var(--gold);border-radius:14px;background:linear-gradient(135deg,rgba(245,197,24,.18),rgba(31,143,208,.22));color:var(--gold2);font-weight:500;font-size:15px}.promo b{color:#fff}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:16px;align-items:stretch}
+.plan{position:relative;display:flex;flex-direction:column;min-width:0;padding:22px 20px;border-radius:16px;background:linear-gradient(160deg,rgba(255,255,255,.96),rgba(214,234,248,.92));color:#12303a;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.plan.top2{background:linear-gradient(160deg,#0f3a5e,#0a2036);color:#fff;border:1.5px solid var(--blue2);box-shadow:0 0 22px rgba(67,182,240,.4)}
+@media(min-width:1000px){.plan.top2{transform:scale(1.03)}}
+.badge{position:absolute;top:12px;right:12px;background:var(--gold);color:#2a1a02;font-weight:800;font-size:12px;padding:3px 10px;border-radius:99px}
+.plan h3{font-size:20px}.plan.top2 h3{color:var(--gold2)}.plan .d{font-size:13.5px;line-height:1.4;opacity:.8;margin:6px 0 14px;min-height:3.9em}
+.price{font-size:clamp(22px,2vw,28px);font-weight:800;color:#0e5f94;line-height:1.15;margin-bottom:12px}.plan.top2 .price{color:var(--blue2)}
+.plan ul{list-style:none;margin:0 0 14px;padding:0;font-size:14.5px;flex:1}.plan li{padding:5px 0 5px 26px;position:relative}.plan li::before{content:"✓";position:absolute;left:0;color:var(--blue);font-weight:700}.plan.top2 li::before{color:var(--blue2)}
+.plan .btn{margin-top:14px;width:100%;padding:12px 10px}
+.note{text-align:center;color:var(--mute);font-size:13px;margin-top:14px}
+.faq{max-width:820px;margin:0 auto;display:grid;gap:10px}
+details{background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:14px;padding:0 18px}
+summary{cursor:pointer;list-style:none;padding:15px 0;font-weight:600;display:flex;justify-content:space-between;gap:14px}summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--blue2);font-size:22px;line-height:1}details[open] summary::after{content:"–"}
+details p{color:#dce8f2;padding:0 0 15px;font-size:15px}
+.ct{display:flex;flex-wrap:wrap;gap:12px;padding:10px;max-width:700px;margin:14px auto 0;border-radius:24px;border:1px solid var(--line);background:rgba(9,22,44,.88)}
+.cb{flex:1 1 220px;min-height:62px;border-radius:16px;display:flex;align-items:center;justify-content:center;gap:12px;padding:8px 16px;font-size:15px;font-weight:600;text-align:center;border:1.5px solid var(--blue2);background:linear-gradient(135deg,#0e5f94,#1479b8);box-shadow:0 0 18px rgba(67,182,240,.3);transition:transform .18s,filter .25s}
+.cb.g{background:rgba(255,255,255,.08);border-color:var(--gold);box-shadow:none}.cb.wa{background:#1fa855;border-color:#25d366}
+.tagl{text-align:center;letter-spacing:.12em;color:var(--gold);font-size:13px;margin-top:26px}
+.em{display:block;text-align:center;margin-top:16px;color:var(--gold2);font-weight:500;font-size:15px}
+.ft{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:6px 14px;padding:26px 0 24px;font-size:13px;color:var(--mute);text-align:center}.ft a{color:var(--gold2);font-weight:600}
+@media(max-width:520px){.card,.steps li{padding:15px}.tagl{letter-spacing:.04em;font-size:11.5px}.mbody{padding:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="w"><a class="b" href="#top" aria-label="Home"><i>🎓</i><span>MAXTON LEARN<small>Training Consultancy</small></span></a>
+<nav class="l" aria-label="Menu"><a href="#features">Features</a><a href="#phases">Phases</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Book a demo</a></div></header>
+<main id="top"><div class="w hero">
+ <div class="ht">
+  <span class="it">Learn, assess, certify</span>
+  <h1>One system for Maxton’s students, facilitators and admin.</h1>
+  <p class="sub">Online manuals, exams, practical assessments and certificates, built around EWSETA and QCTO requirements. Works on any phone, no app store needed.</p>
+  <div class="cta-r"><a class="btn y" href="#contact">🎁 Book a live demo</a><a class="btn g" href="#features">See features</a><a class="btn g" href="#phases">See the plan</a></div>
+  <p class="hint">👉 Try the demo: click the tabs</p>
+ </div>
+ <div class="dm"><div class="mock" id="demo">
+  <div class="mbar" role="tablist" aria-label="System demonstration">
+   <button role="tab" aria-selected="true" aria-controls="p-adm" id="t-adm">🧑‍💼 Admin</button>
+   <button role="tab" aria-selected="false" aria-controls="p-man" id="t-man" tabindex="-1">📚 Manuals</button>
+   <button role="tab" aria-selected="false" aria-controls="p-ex" id="t-ex" tabindex="-1">📝 Exams</button>
+   <button role="tab" aria-selected="false" aria-controls="p-pr" id="t-pr" tabindex="-1">🛠️ Practical</button>
+   <button role="tab" aria-selected="false" aria-controls="p-ce" id="t-ce" tabindex="-1">🏅 Certificates</button>
+   <button role="tab" aria-selected="false" aria-controls="p-re" id="t-re" tabindex="-1">📊 Reports</button>
+  </div>
+  <div class="mbody pn" id="p-adm" role="tabpanel" aria-labelledby="t-adm">
+   <div class="k g"><small>Active students</small><b>142</b><i>in 6 cohorts</i></div><div class="k a"><small>New this week</small><b>18</b><i>registrations</i></div><div class="k r"><small>Fees overdue</small><b>9</b><i>students</i></div><div class="k"><small>Facilitators</small><b>5</b><i>allocated</i></div>
+   <div class="rows"><div><span>T. Mokoena · Wireman’s Licence<small>Cohort Feb · ID and documents uploaded</small></span><em class="e1">Enrolled</em></div><div><span>S. Dlamini · Electrical Trade Test<small>Proof of payment pending</small></span><em class="e3">Awaiting fee</em></div><div><span>P. Nkosi · Pre-Trade Testing<small>ID copy missing</small></span><em class="e2">Documents</em></div></div>
+  </div>
+  <div class="mbody pn" id="p-man" role="tabpanel" aria-labelledby="t-man" hidden>
+   <div class="k g"><small>Manuals</small><b>36</b><i>PDF, video, slides</i></div><div class="k a"><small>My progress</small><b>64%</b><i>Wireman’s Licence</i></div><div class="k"><small>Offline</small><b>8</b><i>downloaded</i></div><div class="k"><small>Next up</small><b>Module 5</b><i>Earthing</i></div>
+   <div class="rows"><div><span>Module 4 · Single-phase wiring<small>PDF · 42 pages</small></span><em class="e1">Completed</em></div><div><span>Module 5 · Earthing and protection<small>Video · 18 min</small></span><em class="e3">In progress</em></div><div><span>Module 6 · Testing and inspection<small>Slides · 30 slides</small></span><em class="e2">Locked</em></div></div>
+  </div>
+  <div class="mbody pn" id="p-ex" role="tabpanel" aria-labelledby="t-ex" hidden>
+   <div class="k"><small>Theory test</small><b>40 min</b><i>25 questions</i></div><div class="k a"><small>Attempt</small><b>1 of 2</b><i>per session</i></div><div class="k g"><small>Auto-marked</small><b>82%</b><i>last result</i></div><div class="k"><small>Pass mark</small><b>60%</b><i>competent</i></div>
+   <div class="rows"><div><span>Q7 · Safe isolation sequence<small>Multiple choice · randomised order</small></span><b>2 pts</b></div><div><span>Q12 · Name three PPE items<small>Short answer · marked by facilitator</small></span><em class="e3">Manual</em></div><div><span>Activity log<small>Start time, tab changes and submission</small></span><em class="e1">Recorded</em></div></div>
+  </div>
+  <div class="mbody pn" id="p-pr" role="tabpanel" aria-labelledby="t-pr" hidden>
+   <div class="k g"><small>Competent</small><b>11</b><i>this month</i></div><div class="k r"><small>Not yet competent</small><b>3</b><i>re-assess</i></div><div class="k a"><small>PoE to review</small><b>7</b><i>submissions</i></div><div class="k"><small>Photos and video</small><b>46</b><i>attached</i></div>
+   <div class="rows"><div><span>Install a DB board · T. Mokoena<small>Checklist 12/12 · 4 photos · tablet sign-off</small></span><em class="e1">Competent</em></div><div><span>Conduit and wiring · S. Dlamini<small>Checklist 8/12 · comment added</small></span><em class="e2">Not yet competent</em></div><div><span>Re-assessment · P. Nkosi<small>Attempt 2 · full history kept</small></span><em class="e3">Moderation</em></div></div>
+  </div>
+  <div class="mbody pn" id="p-ce" role="tabpanel" aria-labelledby="t-ce" hidden>
+   <div class="k g"><small>Issued</small><b>955</b><i>certificates</i></div><div class="k a"><small>Ready to issue</small><b>12</b><i>this week</i></div><div class="k"><small>Verified</small><b>38</b><i>by employers</i></div><div class="k"><small>Format</small><b>PDF + QR</b><i>on every one</i></div>
+   <div class="rows"><div><span>MX-2026-00955 · T. Mokoena<small>Wireman’s Licence · Single Phase</small></span><em class="e1">Valid</em></div><div><span>Employer scans the QR code<small>Opens a public page with name, course and date</small></span><em class="e1">Verified</em></div><div><span>Reprint request<small>Original certificate number is kept</small></span><em class="e3">Pending</em></div></div>
+  </div>
+  <div class="mbody pn" id="p-re" role="tabpanel" aria-labelledby="t-re" hidden>
+   <div class="k g"><small>Pass rate</small><b>87%</b><i>last 12 months</i></div><div class="k a"><small>Attendance</small><b>93%</b><i>average</i></div><div class="k"><small>Graduates</small><b>955</b><i>total</i></div><div class="k"><small>Audit export</small><b>1 click</b><i>PDF or Excel</i></div>
+   <div class="rows"><div><span>Wireman’s Licence<small>Pass rate by course</small></span><b>91%</b></div><div><span>Electrical Trade Test<small>Pass rate by course</small></span><b>84%</b></div><div><span>Pre-Trade Testing<small>Pass rate by course</small></span><b>86%</b></div></div>
+  </div>
+ </div><p class="cl">Demonstration with sample data, for illustration only.</p></div>
+</div>
+<div class="ev"><div class="w"><ul><li>📚 Online manuals</li><li>📝 Exams</li><li>🛠️ Practical checklists</li><li>📁 Portfolio of Evidence</li><li>🏅 QR certificates</li><li>📱 Works on phones</li></ul></div></div>
+<section id="features"><div class="w">
+ <h2>Everything Maxton needs in one place</h2>
+ <p class="sub">From registration to certificate, without paper files or spreadsheets.</p>
+ <h3 class="grp">Admin</h3>
+ <div class="grid">
+  <article class="card"><div class="ico">🧾</div><h3>Registration and enrolment</h3><p>ID number, contact details, documents and cohort for every student.</p></article>
+  <article class="card"><div class="ico">📘</div><h3>Courses and programmes</h3><p>Set up your 12 courses, modules and fees once and reuse them.</p></article>
+  <article class="card"><div class="ico">💳</div><h3>Payments and invoices</h3><p>Fees, instalments and outstanding balances per student.</p></article>
+  <article class="card"><div class="ico">📊</div><h3>Reports and audit exports</h3><p>Pass rates, attendance and graduates, ready for accreditation audits.</p></article>
+ </div>
+ <h3 class="grp">Students</h3>
+ <div class="grid">
+  <article class="card"><div class="ico">📚</div><h3>Manuals online</h3><p>PDF, video and slides by course and module, with download for low-data use.</p></article>
+  <article class="card"><div class="ico">📈</div><h3>Progress tracking</h3><p>Students see what they finished and what comes next.</p></article>
+  <article class="card"><div class="ico">💬</div><h3>WhatsApp and SMS alerts</h3><p>Timetables, results and announcements where learners already are.</p></article>
+  <article class="card"><div class="ico">🏅</div><h3>Results and certificates</h3><p>Download results and a certificate with a QR code employers can verify.</p></article>
+ </div>
+ <h3 class="grp">Assessments</h3>
+ <div class="grid">
+  <article class="card"><div class="ico">📝</div><h3>Theory tests</h3><p>Multiple choice, true or false and short answers, with timers and auto-marking.</p></article>
+  <article class="card"><div class="ico">🛠️</div><h3>Practical checklists</h3><p>Facilitators mark competent or not yet competent on a phone or tablet and attach photos or video.</p></article>
+  <article class="card"><div class="ico">📁</div><h3>Portfolio of Evidence</h3><p>Students upload evidence, facilitators review and sign it off.</p></article>
+  <article class="card"><div class="ico">🔍</div><h3>Moderation and re-assessment</h3><p>A second person reviews a sample, and every attempt stays on record.</p></article>
+ </div>
+</div></section>
+<section><div class="w">
+ <h2>A login for every role</h2>
+ <p class="sub">Each person sees only what they need.</p>
+ <div class="grid">
+  <article class="card"><div class="ico">🧑‍💼</div><h3>Admin</h3><p>Manages students, courses, fees, facilitators and reports.</p></article>
+  <article class="card"><div class="ico">🧑‍🏫</div><h3>Facilitator</h3><p>Teaches, assesses and marks theory and practical work.</p></article>
+  <article class="card"><div class="ico">🎓</div><h3>Student</h3><p>Learns, takes tests, submits evidence and collects certificates.</p></article>
+  <article class="card"><div class="ico">✅</div><h3>Moderator</h3><p>Reviews marks and evidence for SETA and QCTO audits.</p></article>
+ </div>
+</div></section>
+<section><div class="w">
+ <h2>Built for trust and compliance</h2>
+ <p class="sub">Designed for accredited, hands-on training in South Africa.</p>
+ <div class="grid g3">
+  <article class="card"><div class="ico">🔒</div><h3>POPIA-ready storage</h3><p>Personal data is stored securely with access limited by role.</p></article>
+  <article class="card"><div class="ico">🛡️</div><h3>Exam integrity</h3><p>Randomised questions, one attempt per session and an activity log.</p></article>
+  <article class="card"><div class="ico">📱</div><h3>Installs like an app</h3><p>Works in the browser on phone, tablet or computer. No app store needed.</p></article>
+ </div>
+</div></section>
+<section><div class="w">
+ <h2>How we get started</h2>
+ <p class="sub">A working first version, then we grow it with Maxton.</p>
+ <ol class="steps">
+  <li><b>1</b><div><h3>Walk through your courses</h3><p>We map your 12 courses, modules and assessment rules.</p></div></li>
+  <li><b>2</b><div><h3>Load manuals and students</h3><p>Upload your manuals and import current students.</p></div></li>
+  <li><b>3</b><div><h3>Train the facilitators</h3><p>A short session on marking, checklists and evidence.</p></div></li>
+  <li><b>4</b><div><h3>Go live</h3><p>Students log in, learn and take exams online.</p></div></li>
+ </ol>
+</div></section>
+<section id="phases"><div class="w">
+ <h2>Three phases, one step at a time</h2>
+ <p class="sub">Start with the essentials and add more when you are ready.</p>
+ <p class="promo">🎁 <b>Free live demo</b> for Maxton Training Consultancy, no obligation</p>
+ <div class="plans">
+  <article class="plan"><h3>Phase 1 · Core</h3><p class="d">Everything students and admin need to start learning online.</p><div class="price">Quote on request</div>
+   <ul><li>Admin login</li><li>Student registration</li><li>Courses and manuals</li><li>Online quizzes and exams</li><li>Results</li></ul><a class="btn" href="#contact">Ask about Phase 1</a></article>
+  <article class="plan top2"><span class="badge">Key for audits</span><h3>Phase 2 · Practical</h3><p class="d">Practical assessment and proof of competence.</p><div class="price">Quote on request</div>
+   <ul><li>Practical checklists</li><li>Portfolio of Evidence uploads</li><li>Re-assessment history</li><li>Moderation workflow</li><li>Certificates with QR verification</li></ul><a class="btn y" href="#contact">Ask about Phase 2</a></article>
+  <article class="plan"><h3>Phase 3 · Business</h3><p class="d">Money, reporting and student communication.</p><div class="price">Quote on request</div>
+   <ul><li>Payments and invoices</li><li>Reports and audit exports</li><li>WhatsApp and SMS notifications</li><li>Multi-language manuals</li></ul><a class="btn" href="#contact">Ask about Phase 3</a></article>
+ </div>
+ <p class="note">Prices depend on the number of students and courses. Final scope is agreed with Maxton.</p>
+</div></section>
+<section id="faq"><div class="w">
+ <h2>Frequently asked questions</h2>
+ <p class="sub">What clients usually ask before starting.</p>
+ <div class="faq">
+  <details><summary>Do students need a computer?</summary><p>No. It works on any smartphone browser, and manuals can be downloaded for use with limited data.</p></details>
+  <details><summary>Can facilitators mark practical work on site?</summary><p>Yes. They complete the checklist on a phone or tablet and attach photos or video of the work.</p></details>
+  <details><summary>Will it help with EWSETA and QCTO audits?</summary><p>Yes. Every mark, attempt and piece of evidence is recorded, and reports can be exported for moderators and auditors.</p></details>
+  <details><summary>Is student data safe?</summary><p>Data is stored securely, with access limited by role and handled in line with POPIA.</p></details>
+  <details><summary>Can we start small?</summary><p>Yes. Phase 1 covers registration, manuals and exams. Practical assessment and payments follow in later phases.</p></details>
+ </div>
+</div></section>
+<section class="cta" id="contact"><div class="w">
+ <h2>See it working for Maxton</h2>
+ <p class="sub">Book a free live demo and we will show your courses inside the system.</p>
+ <div class="ct"><a class="cb wa" href="https://wa.me/258879920080?text=Hello%2C%20I%20would%20like%20a%20demo%20of%20Maxton%20Learn">💬 WhatsApp +258 87 99 200 80</a><a class="cb g" href="tel:+258848920080">📞 Call +258 84 89 20080</a></div>
+ <a class="em" href="mailto:bbsinternetcafe@gmail.com">✉️ bbsinternetcafe@gmail.com</a>
+ <p class="tagl">LEARN · ASSESS · CERTIFY</p>
+</div></section>
+</main>
+<footer class="ft w"><span>Demonstration prepared for Maxton Training Consultancy (Pty) Ltd</span><span>Built by BBS Internet Cafe</span></footer>
+<script>
+(function(){var d=document.getElementById('demo');if(!d)return;var tabs=[].slice.call(d.querySelectorAll('[role=tab]'));
+function go(t,f){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});if(f)t.focus()}
+tabs.forEach(function(t,i){t.addEventListener('click',function(){go(t)});t.addEventListener('keydown',function(e){var n=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:-1;if(n>=0){e.preventDefault();go(tabs[(n+tabs.length)%tabs.length],1)}})})})();
+</script>
+</body>
+</html>
